@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hydra 2.0 - Order Now</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hydra 2.0 Series – D20 Model</h1>
+        <p class="desc">
+            Experience professional-grade sound with the Hydra 2.0 Series. Equipped with D20 HF drivers for crystal-clear highs,
+            100W bass speakers for deep, powerful lows, and a high-performance amplifier for balanced, competition-ready output.
+            Perfect for DJs, live events, and outdoor shows.
+        </p>
+        <p class="price-list">
+            <strong>Prices:</strong><br>
+            2 HFs - ₹5000<br>
+            4 HFs - ₹7000<br>
+            6 HFs - ₹10000<br>
+            8 HFs - ₹18000
+        </p>
+        <form id="orderForm">
+            <label>Name:</label>
+            <input type="text" id="name" required>
+
+            <label>Address:</label>
+            <textarea id="address" required></textarea>
+
+            <label>Quantity (HFs):</label>
+            <select id="quantity">
+                <option value="2">2 HFs</option>
+                <option value="4">4 HFs</option>
+                <option value="6">6 HFs</option>
+                <option value="8">8 HFs</option>
+            </select>
+
+            <button type="button" onclick="placeOrder()">Buy Now</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
